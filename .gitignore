@@ -1,0 +1,5 @@
+# Claude Code personal settings and local files
+/.claude/settings.local.json
+.Rhistory
+.RData
+.Rproj.user/
